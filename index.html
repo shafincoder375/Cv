@@ -1,0 +1,61 @@
+<!doctype html>
+
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>দুইটা ফটো দেখাবে</title>
+  <style>
+    :root { --gap: 18px; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, "Noto Sans Bengali", sans-serif;
+      background: #f8fafc; color: #0f172a;
+      display: grid; place-items: center; min-height: 100svh; padding: 20px;
+    }
+    .wrap {
+      width: min(1100px, 100%);
+    }
+    h1 { font-size: 20px; line-height: 1.2; margin: 0 0 14px; font-weight: 600; text-align: center; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--gap);
+    }
+    @media (min-width: 768px) {
+      .grid { grid-template-columns: 1fr 1fr; }
+    }
+    figure {
+      margin: 0; background: white; border-radius: 18px; padding: 10px; box-shadow: 0 8px 24px rgba(2, 6, 23, 0.08);
+      display: grid; gap: 8px; align-content: start;
+    }
+    img { width: 100%; height: auto; display: block; border-radius: 12px; }
+    figcaption { font-size: 14px; color: #475569; text-align: center; }
+    .hide { display:none; }
+    .footer { text-align:center; margin-top: 18px; font-size: 13px; color:#334155; }
+    a.button { display:inline-block; padding:10px 14px; border-radius:12px; background:#0ea5e9; color:#fff; text-decoration:none; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>দুইটা ফটো</h1><section class="grid" id="photos">
+  <!-- Photo 1 -->
+  <figure>
+    <img src="https://i.ibb.co.com/PGX5qDPL/IMG-20250819-083259.png" alt="Photo 1" loading="lazy" />
+    <figcaption class="hide">Photo 1</figcaption>
+  </figure>
+
+  <!-- Photo 2 -->
+  <figure>
+    <img src="https://i.ibb.co.com/Fkry3gQf/IMG-20250819-083359.png" alt="Photo 2" loading="lazy" />
+    <figcaption class="hide">Photo 2</figcaption>
+  </figure>
+</section>
+
+<p class="footer">
+  শুধু দুইটা ফটো দেখানোর সিম্পল সাইট।
+</p>
+
+  </main>
+</body>
+</html>
